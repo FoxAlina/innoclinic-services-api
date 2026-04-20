@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="InnoclinicService.Application/InnoclinicService.Application.csproj" />
+    <Project Path="InnoclinicService.Domain/InnoclinicService.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="InnoclinicService.Infrastructure/InnoclinicService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Persistence/">
+    <Project Path="InnoclinicService.Persistence/InnoclinicService.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="InnoclinicService/InnoclinicService.WebApi.csproj" />
+  </Folder>
+</Solution>
