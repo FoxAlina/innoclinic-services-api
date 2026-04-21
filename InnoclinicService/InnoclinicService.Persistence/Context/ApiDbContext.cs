@@ -40,7 +40,7 @@ public class ApiDbContext : DbContext, IApiDbContext
 
             entity.HasIndex(e => e.Id)
                 .IsUnique()
-                .HasDatabaseName("IX_DoctorSpecializations_Id");
+                .HasDatabaseName("IX_Specializations_Id");
         });
 
         modelBuilder.Entity<User>().ToTable(t => t.ExcludeFromMigrations());
